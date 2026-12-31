@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the TanStack Start file-based router and implement landing-page modules in `src/components/sashiko/`; this isolates the long sales page without replacing framework routing.
+- Checkout uses client-safe schema and integer-cent totals from `src/lib/checkout.ts`; only confirmed add-ons are enabled and no payment success is simulated.
+- Use semantic theme tokens in `src/styles.css` for the craft-inspired visual language; the page stays consistent across screen sizes and dark theme.
